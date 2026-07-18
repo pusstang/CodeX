@@ -1,0 +1,6 @@
+# Excel temporary lock files
+~$*
+
+# Local Codex workspace metadata
+.agents/
+.codex/
